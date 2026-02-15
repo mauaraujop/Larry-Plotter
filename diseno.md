@@ -1,1 +1,5 @@
 Estructura principal
+
+"Colores"
+
+"Fuentes"
